@@ -61,7 +61,7 @@ export default function AboutSection() {
           <div className="absolute -bottom-7 -right-4 hidden w-[44%] overflow-hidden rounded-xl border-4 border-paper shadow-[0_16px_40px_rgba(19,57,28,0.14)] sm:block">
             <div className="relative aspect-[4/3] w-full">
               <Image
-                src="/image/IMG-3.PNG"
+                src="/image/img-3.png"
                 alt="Sunlit Indian balcony filled with clay pots of tomatoes and fresh herbs"
                 fill
                 sizes="240px"
