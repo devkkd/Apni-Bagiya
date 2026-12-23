@@ -1,26 +1,121 @@
 @import "tailwindcss";
 
+@theme {
+  --color-forest:      #1a4d26;
+  --color-forest-deep: #13391c;
+  --color-forest-dark: #102f17;
+  --color-leaf:        #346e38;
+  --color-sage:        #6d836f;
+  --color-sage-soft:   #eef2ec;
+  --color-gold:        #b48a34;
+  --color-gold-soft:   #e3d0a0;
+  --color-soil:        #593c24;
+  --color-cream:       #f9f6ef;
+  --color-linen:       #f2ede1;
+  --color-paper:       #fcfbf8;
+  --color-ink:         #18241b;
+  --color-mute:        #566358;
+  --color-line:        #e3e0d6;
+
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-body:    var(--font-mona-sans), system-ui, -apple-system, sans-serif;
+  --font-sans:    var(--font-mona-sans), system-ui, -apple-system, sans-serif;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Compatibility aliases so secondary pages inherit the new pairing seamlessly */
+  --font-alegreya: var(--font-playfair);
+  --font-hind:     var(--font-mona-sans);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
+
+::selection {
+  background-color: #dce7da;
+  color: #13391c;
+}
+
+/* Editorial typography utilities */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Calm horizontal marquee animation */
+@keyframes marquee-left {
+  0%   { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes marquee-right {
+  0%   { transform: translate3d(-50%, 0, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 48s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 56s linear infinite;
+}
+
+.animate-marquee-slow {
+  animation: marquee-left 34s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee-left,
+.marquee-wrapper:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left,
+  .animate-marquee-right,
+  .animate-marquee-slow {
+    animation: none;
+  }
+}
+
+/* Hide default Google Translate toolbar, tooltips, and page top offset */
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+iframe.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+#goog-gt-tt,
+.goog-te-balloon-frame,
+.goog-tooltip,
+.goog-tooltip:hover {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+body {
+  top: 0px !important;
+  position: static !important;
+}
+
+.goog-text-highlight {
+  background: transparent !important;
+  box-shadow: none !important;
 }
