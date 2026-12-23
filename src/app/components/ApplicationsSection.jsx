@@ -16,8 +16,8 @@ const SPACES = [
     desc: 'Lush tomatoes, chillies, coriander, tulsi, and roses thriving in everyday clay pots.',
     img: '/image/balcony-garden.jpg',
     href: '/landscaping',
-    span: 'lg:col-span-7',
-    aspect: 'aspect-[16/10]',
+    span: 'col-span-1 sm:col-span-1 lg:col-span-7',
+    aspect: 'aspect-[4/3] sm:aspect-[16/10]',
   },
   {
     title: 'Plant Nurseries & Greenhouses',
@@ -25,8 +25,8 @@ const SPACES = [
     desc: 'Uniform germination, stronger root plugs, and healthier saplings ready for transplant.',
     img: '/image/nursery-scene.jpg',
     href: '/nursery',
-    span: 'lg:col-span-5',
-    aspect: 'aspect-[16/10] lg:aspect-auto lg:h-full',
+    span: 'col-span-1 sm:col-span-1 lg:col-span-5',
+    aspect: 'aspect-[4/3] sm:aspect-[16/10] lg:aspect-auto lg:h-full',
   },
   {
     title: 'Farms, Orchards & Row Crops',
@@ -34,8 +34,8 @@ const SPACES = [
     desc: 'Restores soil organic carbon and improves long-term yield resilience across acreage.',
     img: '/image/k-1.jpg',
     href: '/farmhouse',
-    span: 'lg:col-span-5',
-    aspect: 'aspect-[16/10]',
+    span: 'col-span-1 sm:col-span-1 lg:col-span-5',
+    aspect: 'aspect-[4/3] sm:aspect-[16/10]',
   },
   {
     title: 'Terrace Beds & Seedlings',
@@ -43,8 +43,8 @@ const SPACES = [
     desc: 'Gentle enough for fresh seed trays, delicate indoor foliage, and weekly top-dressing.',
     img: '/image/k-2.jpg',
     href: '/greenhouse',
-    span: 'lg:col-span-7',
-    aspect: 'aspect-[16/10]',
+    span: 'col-span-1 sm:col-span-1 lg:col-span-7',
+    aspect: 'aspect-[4/3] sm:aspect-[16/10]',
   },
 ];
 
@@ -107,12 +107,12 @@ export default function ApplicationsSection() {
         </div>
 
         {/* Asymmetric editorial grid */}
-        <div className="grid gap-6 lg:grid-cols-12">
+        <div className="grid grid-cols-1 gap-5 sm:gap-6 lg:grid-cols-12">
           {SPACES.map((space) => (
             <Link
               key={space.title}
               href={space.href}
-              className={`app-reveal group relative block min-h-[300px] overflow-hidden rounded-2xl bg-forest-deep ${space.span} ${space.aspect}`}
+              className={`app-reveal group relative block overflow-hidden rounded-2xl bg-forest-deep ${space.span} ${space.aspect}`}
             >
               <Image
                 src={space.img}
@@ -129,21 +129,21 @@ export default function ApplicationsSection() {
                     'linear-gradient(to top, rgba(16,42,22,0.88) 0%, rgba(16,42,22,0.34) 48%, rgba(16,42,22,0.06) 100%)',
                 }}
               />
-              <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6 sm:p-8">
+              <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 sm:p-8">
                 <div>
-                  <p className="text-[0.72rem] font-medium uppercase tracking-[0.18em] text-gold-soft">
+                  <p className="text-[0.68rem] font-medium uppercase tracking-[0.18em] text-gold-soft sm:text-[0.72rem]">
                     {space.eyebrow}
                   </p>
-                  <h3 className="mt-1.5 font-display text-[1.55rem] font-medium leading-tight text-white sm:text-[1.75rem]">
+                  <h3 className="mt-1.5 font-display text-[1.2rem] font-medium leading-tight text-white sm:text-[1.55rem] lg:text-[1.75rem]">
                     {space.title}
                   </h3>
-                  <p className="mt-2 max-w-[44ch] text-[0.87rem] leading-relaxed text-[#e2ebe0]">
+                  <p className="mt-1.5 max-w-[44ch] text-[0.82rem] leading-relaxed text-[#e2ebe0] sm:mt-2 sm:text-[0.87rem]">
                     {space.desc}
                   </p>
                 </div>
 
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/35 bg-white/10 text-white backdrop-blur-sm transition group-hover:bg-gold-soft group-hover:text-forest-deep">
-                  <ArrowUpRight className="h-4 w-4" strokeWidth={1.8} />
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/35 bg-white/10 text-white backdrop-blur-sm transition group-hover:bg-gold-soft group-hover:text-forest-deep sm:h-10 sm:w-10">
+                  <ArrowUpRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={1.8} />
                 </span>
               </div>
             </Link>
