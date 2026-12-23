@@ -54,7 +54,7 @@ export default function FloatingChat() {
               {QUICK_REPLIES.map((item) => (
                 <a
                   key={item.label}
-                  href={`https://wa.me/919426567778?text=${encodeURIComponent(item.msg)}`}
+                  href={`https://wa.me/917347382102?text=${encodeURIComponent(item.msg)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-between rounded-xl border border-line bg-paper px-3.5 py-2.5 text-[0.82rem] font-medium text-ink transition hover:border-forest hover:bg-cream hover:text-forest"

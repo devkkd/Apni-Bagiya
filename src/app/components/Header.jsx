@@ -61,8 +61,8 @@ const NAV = [
 const CONTACT = {
   email: 'apnibagiya1@gmail.com',
   tagline: 'Pure Organic Vermicompost · Home & Farm Supply',
-  phone: '+91 94265 67778',
-  tel: '+919426567778',
+  phone: '+91 734 738 2102',
+  tel: '+917347382102',
 };
 
 export default function Header() {

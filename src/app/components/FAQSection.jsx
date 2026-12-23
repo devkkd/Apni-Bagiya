@@ -117,7 +117,7 @@ export default function FAQSection() {
               Share a photo of your plant or garden — we are happy to help on WhatsApp.
             </p>
             <a
-              href="https://wa.me/919426567778?text=Namaste%2C%20mere%20paas%20Apni%20Bagiya%20vermicompost%20ke%20baare%20mein%20ek%20sawaal%20hai."
+              href="https://wa.me/917347382102?text=Namaste%2C%20mere%20paas%20Apni%20Bagiya%20vermicompost%20ke%20baare%20mein%20ek%20sawaal%20hai."
               target="_blank"
               rel="noopener noreferrer"
               className="mt-5 inline-flex items-center gap-2 rounded-full bg-forest-deep px-5 py-2.5 text-[0.86rem] font-medium text-white transition hover:bg-forest"

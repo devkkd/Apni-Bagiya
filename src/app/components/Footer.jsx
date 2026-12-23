@@ -40,8 +40,8 @@ const NAV_LINKS = [
 
 const CONTACT = {
   email: 'apnibagiya1@gmail.com',
-  phone: '+91 94265 67778',
-  tel: '+919426567778',
+  phone: '+91 734 738 2102',
+  tel: '+917347382102',
   address: 'Gujarat, India · Pan-India Dispatch',
 };
 

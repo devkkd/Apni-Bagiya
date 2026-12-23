@@ -1,6 +1,6 @@
 import { MessageCircle } from 'lucide-react';
 
-const NUMBER = '919426567778';
+const NUMBER = '917347382102';
 
 export default function FloatingWhatsApp() {
   const text = encodeURIComponent(

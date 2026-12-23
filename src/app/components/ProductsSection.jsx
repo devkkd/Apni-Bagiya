@@ -173,7 +173,7 @@ export default function ProductsSection() {
                   </div>
 
                   <a
-                    href={`https://wa.me/919426567778?text=${encodeURIComponent(
+                    href={`https://wa.me/917347382102?text=${encodeURIComponent(
                       `Namaste, mujhe Apni Bagiya ${product.title} (${product.weight}) order karna hai.`
                     )}`}
                     target="_blank"

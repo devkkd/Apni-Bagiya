@@ -1,8 +1,8 @@
 export const SITE = {
   brand: 'Apni Bagiya',
   email: 'apnibagiya1@gmail.com',
-  phone: '+91 94265 67778',
-  whatsappNumber: '919426567778',
+  phone: '+91 734 738 2102',
+  whatsappNumber: '917347382102',
   address: 'Gujarat, India · Pan-India Dispatch',
 };
 

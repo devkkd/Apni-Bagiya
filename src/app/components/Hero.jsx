@@ -103,7 +103,7 @@ export default function Hero() {
               </Link>
 
               <a
-                href="https://wa.me/919426567778?text=Namaste%2C%20mujhe%20Apni%20Bagiya%20vermicompost%20order%20karna%20hai."
+                href="https://wa.me/917347382102?text=Namaste%2C%20mujhe%20Apni%20Bagiya%20vermicompost%20order%20karna%20hai."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2.5 rounded-full border border-white/40 bg-white/10 px-6 py-3.5 text-[0.9rem] font-medium text-white backdrop-blur-sm transition hover:border-white hover:bg-white/20"
